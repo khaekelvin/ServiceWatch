@@ -1,0 +1,44 @@
+# Dependencies
+node_modules/
+
+# Build output
+out/
+dist/
+dist-electron/
+release/
+
+# Env and secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editor
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json.example
+
+# Packaging / installers (do not commit binaries)
+*.exe
+*.msi
+*.dmg
+*.pkg
+*.AppImage
+*.snap
+*.blockmap
+*.zip
+*.7z
+*.asar
+*.pfx
+*.p12
+*.pem
+*.key
